@@ -1,0 +1,106 @@
+{
+	"id": "blog_post",
+	"label": "Blog Post",
+	"format": "page",
+	"repeatable": true,
+	"status": true,
+	"json": {
+		"Main": {
+			"uid": {
+				"type": "UID",
+				"config": {
+					"label": "UID",
+					"placeholder": ""
+				}
+			},
+			"title": {
+				"type": "StructuredText",
+				"config": {
+					"label": "Title",
+					"placeholder": "",
+					"allowTargetBlank": true,
+					"single": "heading1"
+				}
+			},
+			"excerpt": {
+				"type": "Text",
+				"config": {
+					"label": "Excerpt",
+					"placeholder": "A brief summary of the blog post"
+				}
+			},
+			"author": {
+				"type": "Text",
+				"config": {
+					"label": "Author",
+					"placeholder": "Author name"
+				}
+			},
+			"publication_date": {
+				"type": "Date",
+				"config": {
+					"label": "Publication Date",
+					"placeholder": ""
+				}
+			},
+			"featured_image": {
+				"type": "Image",
+				"config": {
+					"label": "Featured Image",
+					"constraint": {},
+					"thumbnails": []
+				}
+			},
+			"category": {
+				"type": "Select",
+				"config": {
+					"label": "Category",
+					"placeholder": "Select a category",
+					"options": [
+						"Technology",
+						"Business",
+						"Design",
+						"Marketing",
+						"Development"
+					]
+				}
+			},
+			"content": {
+				"type": "StructuredText",
+				"config": {
+					"label": "Content",
+					"placeholder": "Blog post content",
+					"allowTargetBlank": true,
+					"multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item,rtl"
+				}
+			}
+		},
+		"SEO & Metadata": {
+			"meta_title": {
+				"type": "Text",
+				"config": {
+					"label": "Meta Title",
+					"placeholder": "A title of the page used for social media and search engines"
+				}
+			},
+			"meta_description": {
+				"type": "Text",
+				"config": {
+					"label": "Meta Description",
+					"placeholder": "A brief summary of the page"
+				}
+			},
+			"meta_image": {
+				"type": "Image",
+				"config": {
+					"label": "Meta Image",
+					"constraint": {
+						"width": 2400,
+						"height": 1260
+					},
+					"thumbnails": []
+				}
+			}
+		}
+	}
+}

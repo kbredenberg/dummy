@@ -1,0 +1,108 @@
+[
+	{
+		"links": {
+			"__TYPE__": "GroupContentType",
+			"value": [
+				{
+					"__TYPE__": "GroupItemContent",
+					"value": [
+						[
+							"label",
+							{
+								"__TYPE__": "StructuredTextContent",
+								"value": [
+									{
+										"type": "heading3",
+										"content": {
+											"text": "Better"
+										}
+									}
+								]
+							}
+						],
+						[
+							"link",
+							{
+								"__TYPE__": "LinkContent",
+								"value": {
+									"__TYPE__": "ExternalLink",
+									"url": "http://google.com"
+								}
+							}
+						]
+					]
+				},
+				{
+					"__TYPE__": "GroupItemContent",
+					"value": [
+						[
+							"label",
+							{
+								"__TYPE__": "StructuredTextContent",
+								"value": [
+									{
+										"type": "heading3",
+										"content": {
+											"text": "Blog"
+										}
+									}
+								]
+							}
+						],
+						[
+							"link",
+							{
+								"__TYPE__": "LinkContent",
+								"value": {
+									"__TYPE__": "InternalLink",
+									"link_type": "Document",
+									"id": "mock-blog-page-id",
+									"type": "page",
+									"tags": [],
+									"lang": "en-us",
+									"slug": "blog",
+									"url": "/blog"
+								}
+							}
+						]
+					]
+				},
+				{
+					"__TYPE__": "GroupItemContent",
+					"value": [
+						[
+							"label",
+							{
+								"__TYPE__": "StructuredTextContent",
+								"value": [
+									{
+										"type": "heading3",
+										"content": {
+											"text": "Case Studies"
+										}
+									}
+								]
+							}
+						],
+						[
+							"link",
+							{
+								"__TYPE__": "LinkContent",
+								"value": {
+									"__TYPE__": "InternalLink",
+									"link_type": "Document",
+									"id": "mock-case-studies-page-id",
+									"type": "page",
+									"tags": [],
+									"lang": "en-us",
+									"slug": "case-studies",
+									"url": "/case-studies"
+								}
+							}
+						]
+					]
+				}
+			]
+		}
+	}
+]
